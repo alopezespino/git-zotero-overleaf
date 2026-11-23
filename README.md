@@ -30,6 +30,7 @@ collaborators, and [Who does what](#who-does-what) lists the steps for each.
   - [Step 4. Join a project that is set up (local)](#step-4-join-a-project-that-is-set-up-local)
 - [Part 2. Operation](#part-2-operation)
 - [When something goes wrong](#when-something-goes-wrong)
+- [Folders in this repository](#folders-in-this-repository)
 - [License](#license)
 
 ## How the pieces fit
@@ -294,6 +295,10 @@ problems.
 | Citation undefined everywhere | The paper is not in the collection, or its key changed after an edit to the author or year. Copy the key from Zotero. |
 | `git status` shows `draft (new commits)` | The recorded version is behind. `git add draft`, commit, push. |
 | "Need to specify how to reconcile divergent branches" | Run `git -C draft config pull.rebase false` and pull again. |
+
+## Folders in this repository
+
+This repository holds the guide only: `README.md` and `LICENSE`. Locally, `admin/` is a private folder that is never committed (it is ignored as a whole); `temp/` (scratch) and `work/` (private results) are also ignored.
 
 ## License
 
